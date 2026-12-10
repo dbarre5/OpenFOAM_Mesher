@@ -1,0 +1,4 @@
+SOURCE = \
+stlTrimMesh.C \
+
+# sources
